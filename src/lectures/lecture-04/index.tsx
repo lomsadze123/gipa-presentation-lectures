@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
+import { Link } from "react-router-dom";
 import LectureWrapper from "../../components/LectureWrapper";
 import {
   LayersIcon,
-  PencilIcon,
   PersonIcon,
   ScreenIcon,
 } from "../../components/Icons";
@@ -14,8 +14,6 @@ import ChallengeBlock from "../../components/content/ChallengeBlock";
 import KeyIdea from "../../components/content/KeyIdea";
 import ChoicePicker from "../../components/content/ChoicePicker";
 import Quiz from "../../components/content/Quiz";
-import ElementSteps from "../../components/content/ElementSteps";
-import Checklist from "../../components/content/Checklist";
 
 const img = (n: number) => `/lectures/04/image${n}.png`;
 
@@ -180,11 +178,6 @@ const Lecture04 = () => (
             title: "How digital advertising works",
             detail: "Objectives, metrics, and pricing models",
             icon: LayersIcon,
-          },
-          {
-            title: "Homework: real client campaign",
-            detail: "Plan and pitch a full campaign strategy",
-            icon: PencilIcon,
           },
         ]}
       />
@@ -1027,81 +1020,18 @@ const Lecture04 = () => (
       />
     </section>
 
-    {/* 04 */}
-    <section id="homework">
-      <PartHeading number="04">Homework: real client campaign</PartHeading>
-      <ChallengeBlock title="Campaign planning project">
-        <p>
-          <strong>Your role:</strong> imagine that you are a digital marketing
-          agency. A client comes to you because they want to promote their
-          business, attract new customers, and increase sales.
-        </p>
-        <p>
-          Your agency must prepare a campaign strategy and present it to the
-          client.
-        </p>
-      </ChallengeBlock>
-
-      <h3>Required elements of the campaign</h3>
-      <ElementSteps
-        elements={[
-          {
-            name: "Client and business overview",
-            question:
-              "Introduce the business, its products or services, and its target audience. Explain its main marketing challenge.",
-          },
-          {
-            name: "Campaign objectives",
-            question:
-              "What does the client want to achieve: brand awareness, website traffic, leads, or more sales?",
-          },
-          {
-            name: "Digital advertising channels",
-            question:
-              "Choose the most suitable platforms, explain why they fit, and say where the ads will appear.",
-          },
-          {
-            name: "Creative concepts",
-            question:
-              "Develop at least two ad concepts: headlines and copy, suitable formats, example visuals, videos or banners, and calls to action.",
-          },
-          {
-            name: "Advertising budget",
-            question:
-              "Decide the total ad budget, split it across the platforms, and explain why you chose that split.",
-          },
-          {
-            name: "KPIs and campaign measurement",
-            question:
-              "Explain how success will be measured. Select KPIs such as reach, impressions, clicks, CTR, leads, CPL, purchases, CPA, and ROAS.",
-          },
-          {
-            name: "Final presentation and client pitch",
-            question:
-              "Pitch it as to a real client: what you propose, why it fits, how it will work, what results to expect, and how the budget will be used.",
-          },
-        ]}
-      />
-
-      <h3>Before you hand it in</h3>
-      <Checklist
-        storageKey="04-homework-check"
-        items={[
-          "The client, its products, audience, and marketing challenge are introduced.",
-          "The campaign objectives are clear.",
-          "The channels are chosen and justified, with where the ads appear.",
-          "At least two creative concepts, with headlines, copy, formats, visuals, and CTAs.",
-          "The total budget and its split across platforms are explained.",
-          "The KPIs are selected and explained.",
-          "The pitch covers what, why, how, expected results, and budget use.",
-        ]}
-      />
-
-      <KeyIdea>
-        Final deliverable: a complete campaign strategy with creative concepts,
-        budget, channels, and KPIs, presented as a professional agency pitch.
-      </KeyIdea>
-    </section>
+    <Callout type="tip" title="Your homework">
+      <p>
+        Put this lecture into practice:{" "}
+        <Link
+          to="/homework/02"
+          className="font-semibold text-accent-600 underline underline-offset-2 hover:text-accent-500"
+        >
+          Homework 02: build a real client campaign
+        </Link>
+        .
+      </p>
+    </Callout>
   </LectureWrapper>
 );
 

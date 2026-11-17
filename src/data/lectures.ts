@@ -56,7 +56,6 @@ export const lectures: LectureInfo[] = [
       "Google Ads",
       "Meta Ads",
       "Metrics & pricing",
-      "Client campaign",
     ],
     status: "open",
   },

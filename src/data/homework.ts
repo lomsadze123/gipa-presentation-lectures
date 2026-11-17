@@ -24,7 +24,20 @@ export const homework: HomeworkInfo[] = [
     tags: ["Team presentation", "Business case", "Break-even", "10 slides"],
     status: "open",
   },
-  locked("02"),
+  {
+    id: "02",
+    title: "Build a Real Client Campaign",
+    tagline:
+      "Act as a Georgian digital agency: research, plan, budget, and pitch a full campaign for a real brand.",
+    tags: [
+      "Georgian brand",
+      "Market research",
+      "Ad costs",
+      "$5,000 budget",
+      "Client pitch",
+    ],
+    status: "open",
+  },
   locked("03"),
 ];
 
