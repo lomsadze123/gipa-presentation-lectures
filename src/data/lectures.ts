@@ -59,8 +59,28 @@ export const lectures: LectureInfo[] = [
     ],
     status: "open",
   },
-  locked("05"),
-  locked("06"),
+  {
+    id: "05",
+    title: "Student Presentations",
+    tagline:
+      "Students act as a Georgian digital agency and pitch a full campaign for a real brand.",
+    tags: ["Client pitch", "Campaign strategy", "Homework 02"],
+    status: "open",
+  },
+  {
+    id: "06",
+    title: "The Power of You",
+    tagline:
+      "Professional identity, communication, and self-confidence.",
+    tags: [
+      "Self-introduction",
+      "Job interviews",
+      "Conversation",
+      "Confidence",
+      "Growth mindset",
+    ],
+    status: "open",
+  },
   locked("07"),
   locked("08"),
 ];
